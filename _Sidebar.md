@@ -1,4 +1,4 @@
 - [Home](./Home)
 - Data Formats:
-    - [QR Output](./Match-Data-Output---QR-Code)
+    - [QR Output](./Match-Data-Output)
  
