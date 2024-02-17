@@ -1,5 +1,7 @@
 - [Home](./Home)
 - Data Formats:
-    - [Match Data Output](./Match-Data-Output)
     - [Schedule Input](./Schedule-Input)
+- Scouting Questions:
+    - [Match Scouting](./Match-Scouting-Questions)
+    - [Superscouting](./Superscouting-Questions)
  
